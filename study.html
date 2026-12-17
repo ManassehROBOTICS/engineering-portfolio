@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study materials | Manasseh</title>
+  <meta name="description" content="Electrical engineering study materials and notes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-page="study">
+  <header id="site-header"></header>
+  <main class="wrap">
+    <div class="page-head"><h1>Study materials</h1><p>Browse study notes by course or search by topic.</p></div>
+    <div class="page-body">
+      <div class="filters">
+        <label>Search notes<input id="studySearch" type="search" placeholder="Search by title or topic"></label>
+        <label>Course<select id="studyCourse"><option value="all">All courses</option></select></label>
+      </div>
+      <div id="studyList"></div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

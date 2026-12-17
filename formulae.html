@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Electrical engineering formula handbook and interactive engineering calculators.">
+  <title>Engineering Formulae & Calculator | Manasseh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-page="formulae">
+  <header id="site-header"></header>
+  <main class="wrap">
+    <section class="page-head">
+      <p class="eyebrow">ENGINEERING REFERENCE TOOLKIT</p>
+      <h1>Engineering Formulae & Calculator</h1>
+      <p>A practical reference for common electrical engineering formulas, plus calculators that show the formula, substitution and result.</p>
+      <div class="formula-shortcuts">
+        <a class="btn primary" href="#calculator">Open calculator</a>
+        <a class="btn" href="#formula-library">Browse formula library</a>
+      </div>
+    </section>
+
+    <section class="formula-section" id="calculator">
+      <div class="section-heading"><div><p class="eyebrow">INTERACTIVE TOOL</p><h2>Engineering calculator</h2><p class="muted">Choose a calculation, enter known values and calculate. Use consistent SI units.</p></div></div>
+      <div class="calculator-panel">
+        <label class="calc-select-label" for="calcType">Calculation type</label>
+        <select id="calcType" class="calc-select">
+          <option value="ohms">Ohm's law — voltage, current or resistance</option>
+          <option value="dcPower">DC electrical power</option>
+          <option value="singlePhase">Single-phase AC real power</option>
+          <option value="threePhase">Balanced three-phase real power</option>
+          <option value="series">Resistors in series</option>
+          <option value="parallel">Two resistors in parallel</option>
+          <option value="capacitive">Capacitive reactance</option>
+          <option value="inductive">Inductive reactance</option>
+          <option value="frequency">Frequency and period</option>
+          <option value="transformer">Ideal transformer voltage ratio</option>
+          <option value="motorSpeed">Synchronous motor speed</option>
+          <option value="efficiency">Efficiency</option>
+          <option value="energy">Electrical energy</option>
+          <option value="voltageDivider">Voltage divider (two resistors)</option>
+        </select>
+        <div id="calcDescription" class="calc-description" aria-live="polite"></div>
+        <form id="engineeringCalc" novalidate>
+          <div id="calcFields" class="calc-fields"></div>
+          <button class="btn primary calc-submit" type="submit">Calculate result</button>
+        </form>
+        <div id="calcResult" class="calc-result" aria-live="polite" hidden></div>
+      </div>
+      <p class="calc-caution">Learning aid only: verify calculations, units, ratings and applicable standards before using results in real installations or equipment decisions.</p>
+    </section>
+
+    <section class="formula-section" id="formula-library">
+      <div class="section-heading"><div><p class="eyebrow">QUICK REFERENCE</p><h2>Formula summary</h2><p class="muted">Search by topic, formula name or symbol, or filter by subject.</p></div></div>
+      <div class="formula-filters">
+        <label>Search formulae<input id="formulaSearch" type="search" placeholder="e.g. current, power factor, capacitance"></label>
+        <label>Subject<select id="formulaCategory"><option value="all">All subjects</option></select></label>
+      </div>
+      <p id="formulaCount" class="formula-count" aria-live="polite"></p>
+      <div id="formulaList" class="formula-grid"></div>
+    </section>
+
+    <section class="formula-section symbol-guide">
+      <h2>Common symbols and SI units</h2>
+      <div class="symbol-table-wrap"><table class="symbol-table">
+        <thead><tr><th>Quantity</th><th>Symbol</th><th>SI unit</th><th>Unit symbol</th></tr></thead>
+        <tbody>
+          <tr><td>Voltage</td><td>V</td><td>volt</td><td>V</td></tr><tr><td>Current</td><td>I</td><td>ampere</td><td>A</td></tr>
+          <tr><td>Resistance</td><td>R</td><td>ohm</td><td>Ω</td></tr><tr><td>Power</td><td>P</td><td>watt</td><td>W</td></tr>
+          <tr><td>Energy</td><td>E</td><td>joule / kilowatt-hour</td><td>J / kWh</td></tr><tr><td>Frequency</td><td>f</td><td>hertz</td><td>Hz</td></tr>
+          <tr><td>Capacitance</td><td>C</td><td>farad</td><td>F</td></tr><tr><td>Inductance</td><td>L</td><td>henry</td><td>H</td></tr>
+          <tr><td>Impedance</td><td>Z</td><td>ohm</td><td>Ω</td></tr><tr><td>Magnetic flux</td><td>Φ</td><td>weber</td><td>Wb</td></tr>
+          <tr><td>Flux density</td><td>B</td><td>tesla</td><td>T</td></tr><tr><td>Angular frequency</td><td>ω</td><td>radian per second</td><td>rad/s</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/formulae.js"></script>
+</body>
+</html>

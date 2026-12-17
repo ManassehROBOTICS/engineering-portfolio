@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electrical drawings | Manasseh</title>
+  <meta name="description" content="Electrical floor plans, wiring layouts and circuit diagrams.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-page="drawings">
+  <header id="site-header"></header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Electrical drawings</h1>
+      <p>Floor plans, wiring layouts and circuit diagrams I have drawn. Tap a drawing to enlarge it.</p>
+    </div>
+    <div class="page-body">
+      <div class="chips" id="drawingChips"></div>
+      <div class="drawings" id="drawingGrid"></div>
+    </div>
+  </main>
+
+  <dialog id="lightbox" aria-label="Drawing viewer">
+    <img id="lbImg" src="" alt="">
+    <div class="lb-bar">
+      <span id="lbCap"></span>
+      <span style="display:flex;gap:1rem;align-items:center">
+        <a id="lbOpen" href="#" target="_blank" rel="noopener">Open full size</a>
+        <button class="btn" id="lbClose" type="button">Close</button>
+      </span>
+    </div>
+  </dialog>
+
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
