@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manasseh | Electrical engineering student</title>
+  <meta name="description" content="Portfolio of an electrical engineering student: projects, study notes, photos and resume.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">ELECTRICAL • ELECTRONICS • ENGINEERING</p>
+        <h1 id="heroName"></h1>
+        <p class="lede" id="heroTagline"></p>
+        <p class="hero-intro">Exploring practical engineering through installations, electronics, embedded systems and hands-on projects.</p>
+        <div class="actions">
+          <a class="btn primary" href="projects.html">Explore projects</a>
+          <a class="btn" id="heroResume" href="files/resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+      <div class="hero-portrait">
+        <img src="images/engineer-manasseh.jpg" alt="Manasseh wearing a safety helmet at an engineering construction site">
+        <span class="portrait-tag">ON SITE · HANDS-ON ENGINEERING</span>
+      </div>
+      <div class="scope"><canvas id="scope" role="img" aria-label="Two sine waves and their sum on an oscilloscope grid"></canvas></div>
+      <p class="caption">Two AC voltages of the same frequency, and their sum added point by point.</p>
+    </section>
+
+    <section class="block" id="about">
+      <div class="wrap two">
+        <div><h2>About</h2><div id="aboutText"></div></div>
+        <div><h2>Skills</h2><dl class="skills" id="skills"></dl></div>
+      </div>
+    </section>
+
+    <section class="block" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div id="featuredList"></div>
+        <p><a href="projects.html">See all projects</a></p>
+      </div>
+    </section>
+
+    <section class="block" id="study">
+      <div class="wrap">
+        <h2>Study materials</h2>
+        <div id="studyPreview"></div>
+        <p style="margin-top:1rem"><a href="study.html">See all study materials</a></p>
+      </div>
+    </section>
+
+    <section class="block" id="engineering-toolkit">
+      <div class="wrap">
+        <h2>Engineering toolkit</h2>
+        <p>Explore a quick-reference formula library and interactive calculators for common electrical engineering topics.</p>
+        <div class="actions"><a class="btn primary" href="formulae.html">Open formulae & calculator</a></div>
+      </div>
+    </section>
+
+    <section class="block" id="resume">
+      <div class="wrap two">
+        <div><h2>Resume</h2><div class="timeline" id="resumeInfo"></div></div>
+        <div>
+          <h2>Take a copy</h2>
+          <p>The full resume as a PDF.</p>
+          <div class="actions"><a class="btn primary" id="resumeDownload" href="files/resume.pdf" download>Download resume</a></div>
+          <p class="muted" id="resumeUpdated" style="margin-top:0.75rem"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>Open to internships, collaborations and questions about my projects.</p>
+        <div class="actions"><a class="btn primary" id="contactEmail" href="#">Send an email</a></div>
+        <div class="contact-list" id="contactList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
